@@ -1,0 +1,170 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+/* FUNDO */
+body {
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* TÍTULO */
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #000;
+  text-align: center;
+}
+
+.sub {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #555;
+  text-align: center;
+}
+
+/* CAIXAS */
+.box {
+  background-color: #cfa6b8;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+/* TÍTULOS */
+h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #2b2b2b;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: 1.5px solid #d94c87;
+  outline: none;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* INPUTS LADO A LADO */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  flex: 1;
+}
+
+/* BOTÃO */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background-color: #d94c87;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #b83b6d;
+}
+
+/* LISTA */
+#lista {
+  background: transparent;
+  padding: 10px;
+}
+
+/* ITEM DA TAREFA */
+.tarefa {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border: 1.5px solid #d94c87;
+  border-radius: 20px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+}
+
+/* SELECT (URGÊNCIA) */
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: 1.5px solid #d94c87;
+  outline: none;
+  margin-bottom: 12px;
+  font-size: 14px;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* melhora aparência ao clicar */
+select:focus {
+  border-color: #b83b6d;
+}
+
+
+/* TEXTO DA TAREFA */
+.tarefa span {
+  font-size: 14px;
+}
+
+/* BOTÃO EXCLUIR */
+.btn-excluir {
+  width: auto;
+  padding: 6px 14px;
+  border-radius: 15px;
+  background-color: #d94c87;
+  font-size: 13px;
+}
+
+.btn-excluir:hover {
+  background-color: #b83b6d;
+}
+
+/* TOTAL BOX */
+.total-box {
+  background-color: #eee;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.total-box p {
+  font-size: 16px;
+  color: #333;
+}
+
+.total-box h2 {
+  margin: 10px 0;
+  font-size: 26px;
+}
+
+/* ORÇAMENTO */
+#orcamento {
+  background-color: #cfa6b8;
+  border-radius: 15px;
+  padding: 20px;
+}

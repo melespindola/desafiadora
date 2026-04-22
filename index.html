@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Orçamento de tarefas</h1>
+  <p class="sub">Gerencie suas tarefas e calcule o orçamento do projeto</p>
+
+  <!-- VALOR DA HORA -->
+  <div class="box">
+    <h3>Valor por Hora</h3>
+    <input type="number" id="valorHora" value="50">
+  </div>
+
+  
+  <div class="box">
+    <h3>Adicionar Nova Tarefa</h3>
+
+    <div class="row">
+      <input type="text" id="nome" placeholder="Nome da tarefa">
+      <input type="number" id="horas" placeholder="Horas">
+    </div>
+
+    
+    <select id="urgencia">
+      <option value="normal">Sem urgência</option>
+      <option value="urgente">Urgência</option>
+      <option value="muito">Muita urgência</option>
+    </select>
+
+    <button onclick="adicionarTarefa()">Adicionar Tarefa</button>
+  </div>
+
+
+  <div class="box">
+    <h3>Tarefas do Projeto</h3>
+    <div id="lista"></div>
+  </div>
+
+ 
+  <div class="total-box">
+    <div>
+      <p>Total do Projeto</p>
+      <h2>R$ <span id="total">0.00</span></h2>
+    </div>
+
+    <button onclick="mostrarOrcamento()">Ver Orçamento total</button>
+  </div>
+
+ 
+  <div id="orcamento" class="box" style="display: none;">
+    <h2>Orçamento do Projeto</h2>
+    <div id="listaOrcamento"></div>
+    <h3>Total: R$ <span id="totalOrcamento">0.00</span></h3>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
